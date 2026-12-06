@@ -26,7 +26,7 @@ This is a queuing model in which the arrival is Marcovian and departure distribu
 ![image](https://github.com/ramjan1729/Single-server-infinite-capacity---Markov-Model/assets/103921593/5f1fd58d-5929-4c51-89ea-4cef009e5bad)
 
 ## Output :
-![Uploading image.png…]()
+<img width="763" height="512" alt="image" src="https://github.com/user-attachments/assets/7ac2ff2e-5539-4521-93b7-5e5f6f30f0de" />
 
 ## Result :
 The average number of material in the system and in the conveyor and waiting time are successfully found.
